@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liar's Dice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Liar's Dice Game 🎲</h1>
+        
+        <div class="game-setup">
+            <div class="control-group">
+                <label for="orderOfPlay">Order of Play:</label>
+                <select id="orderOfPlay">
+                    <option value="y">Human First</option>
+                    <option value="n">AI First</option>
+                </select>
+            </div>
+            
+            <button id="startNewGame" onclick="startGame()">Start New Game</button>
+        </div>
+        
+        <div class="game-controls">
+            <div class="control-group">
+                <label for="gameIds">Active Games:</label>
+                <select id="gameIds"></select>
+            </div>
+            
+            <div class="control-group">
+                <label for="allCalls">Make a Choice:</label>
+                <select id="allCalls" onchange="handleChoiceSelection()">
+                    <option value="">-- Select a call --</option>
+                </select>
+            </div>
+        </div>
+        
+        <div id="output"></div>
+        
+        <button id="continue-button" style="display: none;" onclick="continueGame()">
+            Continue to Next Round
+        </button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
